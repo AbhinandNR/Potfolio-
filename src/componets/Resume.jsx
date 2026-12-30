@@ -88,7 +88,7 @@ const Resume = () => {
                   <FaEnvelope className="text-[#1a4b8c]" /> abhinandnr1@gmail.com
                 </div>
                 <div className="flex items-center gap-3">
-                  <FaMapMarkerAlt className="text-[#1a4b8c]" /> Sulthan Bathery, Kerala
+                  <FaMapMarkerAlt className="text-[#1a4b8c]" /> Bengaluru, India
                 </div>
                 <a href="https://linkedin.com/in/abhinandnr" target="_blank" rel="noreferrer" className="flex items-center gap-3 hover:text-[#1a4b8c]">
                   <FaLinkedin className="text-[#1a4b8c]" /> linkedin.com/in/abhinandnr
@@ -108,7 +108,7 @@ const Resume = () => {
               <div className="space-y-4 text-[13px] text-gray-700 font-sans">
                 <div>
                   <h4 className="font-bold mb-1 text-gray-900 border-l-2 border-[#1a4b8c] pl-2 uppercase text-[11px]">Frontend</h4>
-                  <p>React, HTML5, CSS3, Bootstrap 5, JavaScript</p>
+                  <p>React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML5, CSS3, Bootstrap 5</p>
                 </div>
                 <div>
                   <h4 className="font-bold mb-1 text-gray-900 border-l-2 border-[#1a4b8c] pl-2 uppercase text-[11px]">Backend</h4>
@@ -116,7 +116,7 @@ const Resume = () => {
                 </div>
                 <div>
                   <h4 className="font-bold mb-1 text-gray-900 border-l-2 border-[#1a4b8c] pl-2 uppercase text-[11px]">Databases</h4>
-                  <p>MySQL, MongoDB</p>
+                  <p>PostgreSQL, Prisma, Firebase, MySQL, MongoDB</p>
                 </div>
                 <div>
                   <h4 className="font-bold mb-1 text-gray-900 border-l-2 border-[#1a4b8c] pl-2 uppercase text-[11px]">Cloud & DevOps</h4>
@@ -163,9 +163,9 @@ const Resume = () => {
             <section>
               <h3 className="text-lg font-bold text-[#1a4b8c] border-b border-gray-200 pb-1 mb-4 uppercase tracking-widest font-sans">Professional Summary</h3>
               <p className="text-[14px] text-gray-700 leading-relaxed text-justify">
-                MCA graduate with real-world internship experience building full-stack web applications and designing mobile app UIs for client projects. 
-                Proficient in Node.js, React.js, and RESTful APIs. Certified in IBM DevOps and AWS Cloud Foundations (NSDC). 
-                Eager to contribute in an entry-level IT role and grow within a collaborative tech team.
+                Full-Stack Developer at Kenmerk Softwares Pvt Ltd, where I started as an intern in December 2025.
+                I build web applications with React, Next.js, TypeScript and Tailwind CSS, backed by Node.js, Express.js, PostgreSQL, Prisma and Firebase.
+                MCA graduate (May 2026), certified in IBM DevOps and AWS Cloud Foundations (NSDC).
               </p>
             </section>
 
@@ -173,6 +173,21 @@ const Resume = () => {
             <section>
               <h3 className="text-lg font-bold text-[#1a4b8c] border-b border-gray-200 pb-1 mb-4 uppercase tracking-widest font-sans">Work Experience</h3>
               <div className="space-y-6">
+                <div>
+                  <div className="flex justify-between items-baseline mb-1">
+                    <h4 className="text-[17px] font-bold text-gray-900">Full-Stack Developer</h4>
+                  </div>
+                  <div className="flex justify-between items-baseline text-sm italic text-gray-600 mb-3 font-sans">
+                    <p className="font-bold text-[#1a4b8c]">Kenmerk Softwares Pvt Ltd</p>
+                    <p className="font-semibold">Apr 2026 – Present</p>
+                  </div>
+                  <ul className="text-[14px] text-gray-700 space-y-2 ml-4 list-disc">
+                    <li>Design, build and maintain web applications using React.js, Node.js, Express.js, Firebase and Firestore.</li>
+                    <li>Convert Figma designs into responsive web and mobile interfaces.</li>
+                    <li>Handle a client e-commerce website, from development and feature delivery to client coordination.</li>
+                    <li>Own unit, integration and end-to-end testing for assigned features.</li>
+                  </ul>
+                </div>
                 <div>
                   <div className="flex justify-between items-baseline mb-1">
                     <h4 className="text-[17px] font-bold text-gray-900">Software Developer Intern</h4>
@@ -201,9 +216,9 @@ const Resume = () => {
                   </div>
                   <div className="flex justify-between items-baseline text-sm italic text-gray-600 font-sans">
                     <p className="font-bold text-[#1a4b8c]">FISAT – Federal Institute of Science And Technology</p>
-                    <p className="font-semibold">2024 – 2026</p>
+                    <p className="font-semibold">2024 – May 2026</p>
                   </div>
-                  <p className="text-xs text-gray-500 mt-1 font-sans">Coursework: Computer Networks, DBMS, Data Structures & Algorithms</p>
+                  <p className="text-xs text-gray-500 mt-1 font-sans">CGPA: 7.3 • Coursework: Computer Networks, DBMS, Data Structures & Algorithms</p>
                 </div>
                 <div>
                   <div className="flex justify-between items-baseline mb-1">
@@ -235,16 +250,24 @@ const Resume = () => {
               <h3 className="text-lg font-bold text-[#1a4b8c] border-b border-gray-200 pb-1 mb-4 uppercase tracking-widest font-sans">Projects</h3>
               <div className="space-y-8">
                 <div>
+                  <h4 className="text-md font-bold text-gray-900 mb-0.5 uppercase">SmartBill – Billing, Inventory and Accounting ERP</h4>
+                  <p className="text-[11px] font-bold text-[#1a4b8c] mb-3 italic font-sans">Next.js • TypeScript • PostgreSQL • Prisma <span className="text-gray-400 font-normal ml-2">Nov 2026 – Present</span></p>
+                  <ul className="text-[14px] text-gray-700 list-disc ml-4 space-y-1">
+                    <li>Built dashboards, mobile field-staff pages and a shared report layout.</li>
+                    <li>Added automated tests. Private client work.</li>
+                  </ul>
+                </div>
+                <div>
                   <h4 className="text-md font-bold text-gray-900 mb-0.5 uppercase">BOOKCYCLE – Circular Economy for Books</h4>
-                  <p className="text-[11px] font-bold text-[#1a4b8c] mb-3 italic font-sans">Next.js • Node.js • Express.js • MongoDB <span className="text-gray-400 font-normal ml-2">Aug – Oct 2025</span></p>
+                  <p className="text-[11px] font-bold text-[#1a4b8c] mb-3 italic font-sans">Next.js • TypeScript • Tailwind CSS • MongoDB <span className="text-gray-400 font-normal ml-2">Aug – Oct 2025</span></p>
                   <ul className="text-[14px] text-gray-700 list-disc ml-4 space-y-1">
                     <li>Full-stack book buy/sell/rent platform aligned with SDG 4 and SDG 12.</li>
-                    <li>Scalable MERN architecture with auth, listings, rental system, and responsive UI.</li>
+                    <li>Next.js application with auth, listings, rental system, and responsive UI.</li>
                   </ul>
                 </div>
                 <div>
                   <h4 className="text-md font-bold text-gray-900 mb-0.5 uppercase">Inventory Forecasting System</h4>
-                  <p className="text-[11px] font-bold text-[#1a4b8c] mb-3 italic font-sans tracking-tight">Personal Project</p>
+                  <p className="text-[11px] font-bold text-[#1a4b8c] mb-3 italic font-sans tracking-tight">Personal Project • React • Python • Flask • Firebase</p>
                   <ul className="text-[14px] text-gray-700 list-disc ml-4 space-y-1">
                     <li>End-to-end forecasting tool covering UI design through backend logic.</li>
                     <li>Data-driven stock predictions to optimize inventory management.</li>

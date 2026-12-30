@@ -115,13 +115,13 @@ const Navbar = () => {
           onClick={() => setIsMenuOpen(!isMenuOpen)}
         >
           <div className="relative w-6 h-6">
-            <span className={`absolute block h-0.5 w-6 bg-gray-800 transform transition-all duration-300 ${
+            <span className={`absolute top-1/2 -mt-px block h-0.5 w-6 bg-gray-800 transform transition-all duration-300 ${
               isMenuOpen ? 'rotate-45 translate-y-0' : '-translate-y-2'
             }`}></span>
-            <span className={`absolute block h-0.5 w-6 bg-gray-800 transform transition-all duration-300 ${
+            <span className={`absolute top-1/2 -mt-px block h-0.5 w-6 bg-gray-800 transform transition-all duration-300 ${
               isMenuOpen ? 'opacity-0' : 'translate-y-0'
             }`}></span>
-            <span className={`absolute block h-0.5 w-6 bg-gray-800 transform transition-all duration-300 ${
+            <span className={`absolute top-1/2 -mt-px block h-0.5 w-6 bg-gray-800 transform transition-all duration-300 ${
               isMenuOpen ? '-rotate-45 translate-y-0' : 'translate-y-2'
             }`}></span>
           </div>

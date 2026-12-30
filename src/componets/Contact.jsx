@@ -162,7 +162,7 @@ const Contact = () => {
           </a>
           <div className="hidden md:block w-2 h-2 rounded-full bg-gray-300"></div>
           <p className="flex items-center gap-3">
-            <span className="text-2xl">📍</span> <span className="font-medium text-gray-700 tracking-wide">Kerala, India</span>
+            <span className="text-2xl">📍</span> <span className="font-medium text-gray-700 tracking-wide">Bengaluru, India</span>
           </p>
         </div>
 

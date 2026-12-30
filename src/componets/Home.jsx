@@ -55,7 +55,7 @@ const Home = () => {
           items-center
           text-center md:text-left
           px-6 md:px-12
-          py-12 md:py-16
+          py-12 md:pt-16 md:pb-80 lg:pb-48
           relative
           overflow-hidden
         "
@@ -106,11 +106,11 @@ const Home = () => {
             </h1>
 
             <p className="text-base md:text-2xl text-gray-600 font-medium tracking-wide">
-          Full Stack Developer | Aspiring Computer Vision Engineer
+          Full-Stack Developer at Kenmerk Softwares Pvt Ltd
             </p>
 
             <p className="text-gray-500 text-sm md:text-lg max-w-2xl mx-auto md:mx-0 leading-relaxed px-2 md:px-0">
-              Passionate full-stack developer with hands-on experience in building scalable web applications. Proficient in Node.js, React.js, and modern development practices with real-world internship exposure.
+              I build web applications with React, Next.js, TypeScript, JavaScript and Tailwind CSS on the frontend, and Node.js, Express.js, PostgreSQL, Prisma and Firebase on the backend.
             </p>
 
             <div className="flex flex-col sm:flex-row flex-wrap gap-3 md:gap-4 pt-4 md:pt-6 justify-center md:justify-start z-20 px-4 md:px-0">
@@ -226,9 +226,13 @@ const Home = () => {
 
           <h2 className="text-3xl md:text-5xl font-bold mb-8 md:mb-14 text-gray-900 text-center">Featured Projects</h2>
 
-          <div className="grid lg:grid-cols-2 xl:grid-cols-4 md:grid-cols-2 gap-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-6 gap-8">
 
             {[
+              {
+                title: "SmartBill",
+                desc: "Billing, inventory and accounting ERP built with Next.js, TypeScript, PostgreSQL and Prisma. Private client work."
+              },
               {
                 title: "Inventory Forecasting",
                 desc: "Company-grade inventory management dashboard predicting sales & defining optimal restocking based on ML data.",
@@ -236,30 +240,29 @@ const Home = () => {
               },
               {
                 title: "BookCycle Marketplace",
-                desc: "Responsive MERN stack e-commerce system built with TypeScript and Tailwind CSS for centralized book trading.",
-                github: "https://github.com/AbhinandNR"
+                desc: "Responsive platform to buy, sell and rent books, built with Next.js, TypeScript, Tailwind CSS and MongoDB.",
+                github: "https://github.com/AbhinandNR/BookCycle"
               },
               {
                 title: "PawCare Solution",
-                desc: "Comprehensive pet care platform with PHP backend and MySQL database for managing pet services and adoption.",
-                github: "https://github.com/AbhinandNR"
+                desc: "Comprehensive pet care platform with PHP backend and MySQL database for managing pet services and adoption."
               },
               {
                 title: "AI Chatbot Infrastructure",
-                desc: "Scalable NLP conversational model deployment maintaining high availability and low latency.",
-                github: "https://github.com/AbhinandNR"
+                desc: "Scalable NLP conversational model deployment maintaining high availability and low latency."
               }
             ].map((project, index) => (
 
               <div
                 key={index}
                 style={{ transitionDelay: `${index * 150}ms` }}
-                className="
+                className={`
+                  ${index === 3 ? 'lg:col-start-2' : ''} lg:col-span-2
                   bg-white backdrop-blur-lg border border-gray-100 p-8 rounded-2xl shadow-[0_4px_20px_rgba(0,0,0,0.03)]
                   hover:shadow-[0_8px_30px_rgba(79,142,247,0.12)] hover:border-[#4F8EF7]/30 hover:-translate-y-2
                   transition-all duration-300 text-left flex flex-col h-full relative overflow-hidden group
                   reveal-on-scroll
-                "
+                `}
               >
                 <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-[#4F8EF7] to-[#A78BFA] scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></div>
                 <div className="flex-1">

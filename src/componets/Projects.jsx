@@ -24,40 +24,43 @@ const Projects = () => {
   }, { scope: container });
   const projects = [
     {
+      title: "SmartBill",
+      period: "Nov 2026 – Present",
+      problem: "Billing, inventory and accounting need to work from the same data, both in the office and for staff in the field.",
+      solution: "Working on a full-stack ERP that covers all three. I built dashboards, mobile pages for field staff, a shared report layout and automated tests.",
+      techStack: "Next.js, TypeScript, PostgreSQL, Prisma",
+      impact: "Reports follow one shared layout, field staff can work from their phones, and automated tests check the features.",
+      note: "Private client work"
+    },
+    {
       title: "Inventory Forecasting System",
       problem: "Local businesses lacked an accurate way to predict stock demand, often leading to overstocking and expired goods.",
       solution: "Developed a full-stack dashboard utilizing React.js and Python (ML) to analyze sales trends and accurately forecast upcoming inventory requirements.",
-      techStack: "React, Node.js, Python, MongoDB",
+      techStack: "React, Python, Flask, Scikit-learn, Pandas, Firebase",
       impact: "Provided an interactive, data-driven tool that helps warehouse managers make informed restocking decisions.",
-      github: "https://github.com/AbhinandNR/Inventory-Forcasting.git",
-      demo: "#"
+      github: "https://github.com/AbhinandNR/Inventory-Forcasting.git"
     },
     {
       title: "BookCycle Marketplace",
       problem: "University students struggled to find a safe, centralized platform to exchange or buy second-hand academic books.",
-      solution: "Built a responsive MERN stack application allowing seamless user authentication, book listings, and in-app communications.",
-      techStack: "React, Express, Node.js, Tailwind CSS, MongoDB, TypeScript",
+      solution: "Built a responsive Next.js application with user authentication, book listings, a cart, orders and rentals.",
+      techStack: "Next.js, React, TypeScript, Tailwind CSS, MongoDB, NextAuth.js",
       impact: "Delivered a clean, high-performance platform promoting book recycling among students.",
-      github: "https://github.com/AbhinandNR",
-      demo: "#"
+      github: "https://github.com/AbhinandNR/BookCycle"
     },
     {
       title: "PawCare Solution",
       problem: "Pet owners had to switch between multiple apps to manage pet care, adoption, and veterinary services.",
       solution: "Developed a comprehensive pet care platform with a custom-built PHP backend and dynamic MySQL database to manage pet service scheduling and adoption workflows.",
       techStack: "PHP, MySQL, HTML, CSS, Bootstrap",
-      impact: "Demonstrated proficiency in server-side scripting, relational database management, and responsive frontend design.",
-      github: "https://github.com/AbhinandNR",
-      demo: "#"
+      impact: "Demonstrated proficiency in server-side scripting, relational database management, and responsive frontend design."
     },
     {
       title: "AI Chatbot Integration",
       problem: "Websites needed an intelligent, real-time chatbot to handle common customer interactions without human intervention.",
       solution: "Engineered a low-latency conversational backend connected to a sleek React frontend UI.",
       techStack: "Python, FastAPI, React",
-      impact: "Demonstrated strong understanding of RESTful services, real-time networking, and AI integration boundaries.",
-      github: "https://github.com/AbhinandNR",
-      demo: "#"
+      impact: "Demonstrated strong understanding of RESTful services, real-time networking, and AI integration boundaries."
     }
   ];
 
@@ -97,6 +100,7 @@ const Projects = () => {
                     <h3 className="text-3xl font-bold text-gray-900 mb-4 group-hover:text-[#4F8EF7] transition-colors">
                       {p.title}
                     </h3>
+                    {p.period && <p className="text-sm font-semibold text-gray-500 mb-4">{p.period}</p>}
                     <div className="flex flex-wrap gap-2 mb-8">
                       {p.techStack.split(',').map((tech, i) => (
                         <Chip
@@ -115,6 +119,7 @@ const Projects = () => {
                     </div>
                   </div>
                   <div className="flex gap-4 mt-auto">
+                    {p.note && <p className="text-sm font-medium text-gray-500">{p.note}</p>}
                     {p.github && (
                       <Button 
                         href={p.github} 

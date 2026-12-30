@@ -1,4 +1,5 @@
 import React, { useState, useRef } from 'react'
+import { createPortal } from 'react-dom'
 import {
   FaAws, FaShieldAlt, FaBriefcase, FaRobot,
   FaCode, FaGraduationCap, FaTimes, FaExpand,
@@ -157,7 +158,7 @@ const CertImageCard = ({ src, title }) => {
           </span>
         </div>
       </div>
-      {open && <Lightbox src={src} title={title} onClose={() => setOpen(false)} />}
+      {open && createPortal(<Lightbox src={src} title={title} onClose={() => setOpen(false)} />, document.body)}
     </>
   )
 }
@@ -302,7 +303,7 @@ const Certification = () => {
             <div className="flex flex-col md:flex-row md:items-start justify-between gap-4 mb-6">
               <div>
                 <h3 className="text-2xl font-bold text-gray-900 group-hover:text-[#4F8EF7] transition-colors mb-1">
-                  Junior Web Developer
+                  Full-Stack Developer
                 </h3>
                 <p className="text-[#A78BFA] font-semibold text-lg">Kenmerk Softwares Pvt. Ltd.</p>
               </div>
